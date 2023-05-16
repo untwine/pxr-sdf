@@ -38,6 +38,9 @@ TF_REGISTRY_FUNCTION(TfDebug)
         SDF_FILE_FORMAT, "Sdf file format registration");
     TF_DEBUG_ENVIRONMENT_SYMBOL(
         SDF_LAYER, "Sdf layer loading and lifetime");
+    TF_DEBUG_ENVIRONMENT_SYMBOL(
+        SDF_STAGE_VARIABLE_EXPRESSION_PARSING, 
+        "Sdf stage variable expression parsing");
 }
 
 PXR_NAMESPACE_CLOSE_SCOPE
